@@ -484,3 +484,5 @@ $RECYCLE.BIN/
 *.swp
 API/appsettings.json
 API/EventBase.db
+API/EventBase.db-shm
+API/EventBase.db-wal
